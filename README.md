@@ -6,6 +6,6 @@ rust rust rust rust rust rust rust rust rust rust rust rust rust rust rust rust 
 
 pls accept the pull rq <3 bai bai
 
-# lemx33 is a weird person :c
+# lemx33
 
-i wont get into details here because theres 0 point but they sent me weird sexual stuffings... 😭 pls lemx33 delete githubbububububub
+sorry lemx33
